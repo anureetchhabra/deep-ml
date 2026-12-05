@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**53** solved · 38 problems · 0 labs · 14 math · 1 intuition
+**54** solved · 38 problems · 0 labs · 14 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -74,6 +74,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-05 | [solution](intuition/match-score-match-score) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-04 | [solution](intuition/who-did-better-who-did-better) |
 
 ---
