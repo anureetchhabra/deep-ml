@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:42:24.271Z",
+  "generated_at": "2026-12-05T19:47:43.231Z",
   "items": {
     "problem:308": {
       "kind": "problem",
@@ -674,6 +674,17 @@
       "last_pushed_at": "2026-12-05T19:42:23.336Z",
       "language": "python",
       "lines": 11
+    },
+    "math:17": {
+      "kind": "math",
+      "id": "17",
+      "title": "Covariance and Correlation",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/17",
+      "path": "math/0017-covariance-and-correlation",
+      "first_solved_at": "2026-12-05T19:47:42.302Z",
+      "last_pushed_at": "2026-12-05T19:47:42.302Z"
     }
   }
 }
